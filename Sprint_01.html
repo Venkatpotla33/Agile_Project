@@ -1,0 +1,122 @@
+<!-- ====== Login Page Section (Sprint 01) ====== -->
+<style>
+.login-background {
+    background: linear-gradient(rgba(0, 51, 0, 0.9), rgba(0, 102, 0, 0.8)), url('https://images.unsplash.com/photo-1530533718754-001d2668365a?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+.login-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.custom-input {
+    background: transparent !important;
+    border: none !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3) !important;
+    border-radius: 0 !important;
+    color: #ffffff !important;
+    padding-left: 0 !important;
+}
+.custom-input:focus {
+    box-shadow: none !important;
+    border-bottom: 2px solid #00ff9d !important;
+}
+.custom-input::placeholder {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+.custom-btn {
+    background: #00a86b !important;
+    border: none !important;
+    transition: all 0.3s ease !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+.custom-btn:hover {
+    background: #00cc84 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 168, 107, 0.3);
+}
+.social-links {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.social-links a {
+    display: block;
+    color: white;
+    margin: 15px 0;
+    font-size: 20px;
+}
+</style>
+<section id="login" class="vh-100 d-flex align-items-center justify-content-center login-background">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-6 col-lg-4">
+        <div class="card login-card shadow-lg border-0 rounded-4">
+          <div class="card-body p-5">
+            <h2 class="text-white mb-4">Let's Get Started</h2>
+            <p class="text-white-50 mb-5">Enter your credentials to access your account and continue your journey with us.</p>
+
+            <!-- Login Form -->
+            <form>
+            
+            <!-- Social Media Links -->
+            <div class="social-links">
+              <a href="#" class="text-decoration-none"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="text-decoration-none"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="text-decoration-none"><i class="fab fa-google"></i></a>
+            </div>
+              <!-- Email -->
+              <div class="form-group mb-4">
+                <input 
+                  type="email" 
+                  class="form-control custom-input" 
+                  id="email" 
+                  placeholder="Your Email" 
+                  required>
+              </div>
+
+              <!-- Password -->
+              <div class="form-group mb-4">
+                <input 
+                  type="password" 
+                  class="form-control custom-input" 
+                  id="password" 
+                  placeholder="Create Password" 
+                  required>
+              </div>
+
+              <!-- Remember Me Checkbox -->
+              <div class="form-check mb-3">
+                <input 
+                  type="checkbox" 
+                  class="form-check-input" 
+                  id="rememberMe">
+                <label class="form-check-label" for="rememberMe">Remember Me</label>
+              </div>
+
+              <!-- Login Button -->
+              <div class="d-grid">
+                <button type="submit" class="btn btn-primary btn-block rounded-pill">Login</button>
+              </div>
+            </form>
+
+            <!-- Forgot Password and Signup Links -->
+            <div class="text-center mt-3">
+              <a href="#" class="text-decoration-none">Forgot Password?</a>
+              <p class="mt-2 mb-0">Don’t have an account? 
+                <a href="#" class="text-primary text-decoration-none fw-semibold">Sign Up</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== End of Login Page Section ====== -->
